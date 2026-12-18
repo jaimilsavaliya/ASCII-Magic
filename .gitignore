@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.download
+
+# Duplicate root-level assets from Chrome "Save Page As" (canonical copies live in demos/ and backgrounds/)
+/bg-*.jpg
+/demo-*.jpg
+/image-*.jpg

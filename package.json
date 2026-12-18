@@ -1,0 +1,23 @@
+{
+  "name": "ascii-magic-editor",
+  "version": "1.0.0",
+  "description": "ASCII Magic Editor — Free Online Image & Video Shader Tool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --open",
+    "build": "node build-app.js"
+  },
+  "keywords": [
+    "ascii",
+    "shader",
+    "canvas",
+    "image-processing",
+    "video-processing",
+    "dither",
+    "webcodecs",
+    "mp4-muxer"
+  ],
+  "author": "",
+  "license": "ISC"
+}
